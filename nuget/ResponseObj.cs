@@ -32,9 +32,6 @@ namespace APIVerve.API.KeywordExtractor
 
     public partial class Data
     {
-        [JsonProperty("url")]
-        public Uri Url { get; set; }
-
         [JsonProperty("keywordCount")]
         public long? KeywordCount { get; set; }
 
@@ -45,13 +42,16 @@ namespace APIVerve.API.KeywordExtractor
         public long? TotalOccurrences { get; set; }
 
         [JsonProperty("keywords")]
-        public Keywords Keywords { get; set; }
+        public Dictionary<string, long?> Keywords { get; set; }
 
         [JsonProperty("topKeywords")]
         public TopKeyword[] TopKeywords { get; set; }
 
         [JsonProperty("keyPhrases")]
         public KeyPhrase[] KeyPhrases { get; set; }
+
+        [JsonProperty("url")]
+        public Uri Url { get; set; }
     }
 
     public partial class KeyPhrase
@@ -64,39 +64,6 @@ namespace APIVerve.API.KeywordExtractor
 
         [JsonProperty("count")]
         public long? Count { get; set; }
-    }
-
-    public partial class Keywords
-    {
-        [JsonProperty("email")]
-        public long? Email { get; set; }
-
-        [JsonProperty("address")]
-        public long? Address { get; set; }
-
-        [JsonProperty("mail")]
-        public long? Mail { get; set; }
-
-        [JsonProperty("domain")]
-        public long? Domain { get; set; }
-
-        [JsonProperty("addresses")]
-        public long? Addresses { get; set; }
-
-        [JsonProperty("characters")]
-        public long? Characters { get; set; }
-
-        [JsonProperty("retrieved")]
-        public long? Retrieved { get; set; }
-
-        [JsonProperty("internet")]
-        public long? Internet { get; set; }
-
-        [JsonProperty("message")]
-        public long? Message { get; set; }
-
-        [JsonProperty("validation")]
-        public long? Validation { get; set; }
     }
 
     public partial class TopKeyword
