@@ -25,32 +25,19 @@ declare module '@apiverve/keywordextractor' {
 
 
   interface KeywordExtractorData {
-      url:              null | string;
       keywordCount:     number | null;
       topKeyword:       null | string;
       totalOccurrences: number | null;
-      keywords:         Keywords;
+      keywords:         { [key: string]: number | null };
       topKeywords:      TopKeyword[];
       keyPhrases:       KeyPhrase[];
+      url:              null | string;
   }
   
   interface KeyPhrase {
       phrase:    null | string;
       relevance: number | null;
       count:     number | null;
-  }
-  
-  interface Keywords {
-      email:      number | null;
-      address:    number | null;
-      mail:       number | null;
-      domain:     number | null;
-      addresses:  number | null;
-      characters: number | null;
-      retrieved:  number | null;
-      internet:   number | null;
-      message:    number | null;
-      validation: number | null;
   }
   
   interface TopKeyword {
