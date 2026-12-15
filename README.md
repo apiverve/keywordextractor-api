@@ -217,101 +217,141 @@ A real response from the Keyword Extractor API:
   "status": "ok",
   "error": null,
   "data": {
-    "url": "https://en.wikipedia.org/wiki/Email_address",
     "keywordCount": 50,
     "topKeyword": "email",
-    "totalOccurrences": 672,
+    "totalOccurrences": 509,
     "keywords": {
-      "email": 94,
-      "address": 61,
-      "mail": 52,
-      "domain": 34,
-      "addresses": 34,
-      "characters": 27,
-      "retrieved": 27,
-      "internet": 17,
-      "message": 15,
-      "validation": 12
+      "email": 69,
+      "address": 44,
+      "mail": 40,
+      "addresses": 32,
+      "domain": 31,
+      "characters": 26,
+      "allowed": 14,
+      "user": 11,
+      "mailbox": 10,
+      "systems": 10,
+      "validation": 10,
+      "internet": 8,
+      "message": 8,
+      "host": 8,
+      "mailboxes": 8,
+      "character": 8,
+      "quoted": 8,
+      "messages": 7,
+      "server": 7,
+      "system": 6,
+      "internationalized": 6,
+      "account": 6,
+      "smtp": 6,
+      "form": 6,
+      "ascii": 6,
+      "backslash": 6,
+      "servers": 6,
+      "equivalent": 5,
+      "names": 5,
+      "services": 5,
+      "record": 5,
+      "avoid": 5,
+      "provided": 5,
+      "space": 5,
+      "special": 5,
+      "hyphen": 5,
+      "verification": 5,
+      "group": 4,
+      "common": 4,
+      "brackets": 4,
+      "treat": 4,
+      "websites": 4,
+      "case": 4,
+      "protocol": 4,
+      "receive": 4,
+      "list": 4,
+      "spam": 4,
+      "display": 4,
+      "standards": 4,
+      "letters": 4
     },
     "topKeywords": [
       {
         "keyword": "email",
-        "count": 94,
-        "percentage": 14
+        "count": 69,
+        "percentage": 13.6
       },
       {
         "keyword": "address",
-        "count": 61,
-        "percentage": 9.1
+        "count": 44,
+        "percentage": 8.6
       },
       {
         "keyword": "mail",
-        "count": 52,
-        "percentage": 7.7
-      },
-      {
-        "keyword": "domain",
-        "count": 34,
-        "percentage": 5.1
+        "count": 40,
+        "percentage": 7.9
       },
       {
         "keyword": "addresses",
-        "count": 34,
-        "percentage": 5.1
+        "count": 32,
+        "percentage": 6.3
+      },
+      {
+        "keyword": "domain",
+        "count": 31,
+        "percentage": 6.1
       }
     ],
     "keyPhrases": [
       {
-        "phrase": "email addresses",
-        "relevance": 0.621,
-        "count": 5
-      },
-      {
-        "phrase": "mail exchange",
-        "relevance": 0.578,
-        "count": 4
-      },
-      {
-        "phrase": "email address wikipedia",
-        "relevance": 0.574,
+        "phrase": "mail systems",
+        "relevance": 0.595,
         "count": 1
       },
       {
-        "phrase": "mail system",
-        "relevance": 0.558,
-        "count": 2
-      },
-      {
-        "phrase": "smtp",
-        "relevance": 0.523,
-        "count": 4
-      },
-      {
-        "phrase": "valid email",
-        "relevance": 0.512,
-        "count": 2
-      },
-      {
-        "phrase": "mail transfer",
-        "relevance": 0.491,
-        "count": 2
-      },
-      {
-        "phrase": "mailbox host",
-        "relevance": 0.463,
-        "count": 2
-      },
-      {
-        "phrase": "rfc",
-        "relevance": 0.422,
+        "phrase": "email addresses",
+        "relevance": 0.589,
         "count": 5
       },
       {
-        "phrase": "domain name",
-        "relevance": 0.36,
+        "phrase": "email systems",
+        "relevance": 0.581,
+        "count": 1
+      },
+      {
+        "phrase": "mail exchange",
+        "relevance": 0.566,
         "count": 4
+      },
+      {
+        "phrase": "smtp",
+        "relevance": 0.562,
+        "count": 5
+      },
+      {
+        "phrase": "mail transfer",
+        "relevance": 0.537,
+        "count": 3
+      },
+      {
+        "phrase": "mailbox host",
+        "relevance": 0.51,
+        "count": 2
+      },
+      {
+        "phrase": "term email",
+        "relevance": 0.454,
+        "count": 1
+      },
+      {
+        "phrase": "rfc",
+        "relevance": 0.398,
+        "count": 9
+      },
+      {
+        "phrase": "domain names",
+        "relevance": 0.337,
+        "count": 1
       }
-    ]
+    ],
+    "url": "https://en.wikipedia.org/wiki/Email_address"
   }
 }
 ```
